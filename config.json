@@ -1,0 +1,25 @@
+{
+  "sample_rate": 48000,
+  "n_mels": 80,
+  "n_fft": 1024,
+  "hop_length": 512,
+  "max_audio_len": 480000,
+  "cnn_channels": [
+    32,
+    64,
+    128
+  ],
+  "hidden_size": 256,
+  "num_lstm_layers": 3,
+  "dropout": 0.3,
+  "batch_size": 16,
+  "num_epochs": 30,
+  "learning_rate": 0.0003,
+  "weight_decay": 1e-05,
+  "grad_clip": 5.0,
+  "data_dir": "/kaggle/input/datasets/mayarjao/arabic-tts/arabic_tts",
+  "metadata_file": "metadata-wav.csv",
+  "output_dir": "/kaggle/working/",
+  "vocab_size": 39,
+  "best_val_wer": 0.3306919234266684
+}

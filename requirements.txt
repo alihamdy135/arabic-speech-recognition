@@ -1,0 +1,11 @@
+# Full-Stack Arabic Speech Recognition dependencies
+flask>=3.0.0
+flask-cors>=4.0.0
+werkzeug>=3.0.0
+streamlit>=1.30.0
+audio-recorder-streamlit>=0.0.10
+requests>=2.31.0
+
+# Optional: Deep Learning dependencies for executing your custom PyTorch model
+# torch>=2.0.0
+# torchaudio>=2.0.0

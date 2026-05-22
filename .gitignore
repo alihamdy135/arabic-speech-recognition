@@ -1,0 +1,25 @@
+# Environments and system files
+.env
+.venv/
+venv/
+env/
+ENV/
+.DS_Store
+Thumbs.db
+
+# Python & Jupyter Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Streamlit Local configuration
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# Project Specific
+backend/uploads/*
+!backend/uploads/.gitkeep
+__results___files/
+results (4)/
